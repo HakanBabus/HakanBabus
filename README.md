@@ -23,6 +23,21 @@ A few projects that reflect what I like building: creative tools, better develop
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### ⬇️ [QuickGrab](https://github.com/HakanBabus/QuickGrab)
+
+**Fast Windows desktop video & audio downloader**
+
+A modern, local-first Windows desktop downloader for 1000+ sites with global hotkeys (`Ctrl+Alt+D`), up to 4K video & 320k audio, clip trimming, persistent multi-worker queue, browser cookies, and verified self-updates.
+
+<sub>Python · CustomTkinter · yt-dlp · FFmpeg · Inno Setup</sub>
+
+[Explore QuickGrab →](https://github.com/HakanBabus/QuickGrab) · [Download Latest Release →](https://github.com/HakanBabus/QuickGrab/releases/latest)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎬 [CutLoc](https://github.com/HakanBabus/CutLoc)
