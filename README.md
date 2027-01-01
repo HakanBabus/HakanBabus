@@ -2,12 +2,12 @@
 
 # Hakan Cineviz
 
-### Computer Engineering Student · Software Builder · AI & Game Tech
+### Computer Engineering Student · Open Source · AI & Creative Tools
 
-I build **local-first tools, developer workflows, and Minecraft software**.<br>
-I enjoy turning rough experiments into something useful.
+I build tools that help people and AI agents create things.<br>
+I'm especially interested in 3D workflows, local-first software and game technology.
 
-[Featured projects](#featured-projects) · [What I Explore](#what-i-explore) · [All repositories](https://github.com/HakanBabus?tab=repositories)
+[Portfolio](https://hakanbabus.github.io/) · [Featured projects](#featured-projects) · [All repositories](https://github.com/HakanBabus?tab=repositories)
 
 <br>
 
@@ -15,25 +15,21 @@ I enjoy turning rough experiments into something useful.
 
 </div>
 
-<br>
-
 ## Featured Projects
-
-A few projects that reflect what I like building: creative tools, better development workflows, and practical server software.
 
 <table>
 <tr>
 <td colspan="2" valign="top">
 
-### ⬇️ [QuickGrab](https://github.com/HakanBabus/QuickGrab)
+### 🧊 [Meshwork](https://github.com/HakanBabus/Meshwork)
 
-**Fast Windows desktop video & audio downloader**
+**3D models your AI agent can actually finish.**
 
-A modern, local-first Windows desktop downloader for 1000+ sites with global hotkeys (`Ctrl+Alt+D`), up to 4K video & 320k audio, clip trimming, persistent multi-worker queue, browser cookies, and verified self-updates.
+An open-source, code-driven workflow for creating game props, products, rooms and worlds as Python, with geometry checks before the models ship. Designed for AI agents and real production workflows.
 
-<sub>Python · CustomTkinter · yt-dlp · FFmpeg · Inno Setup</sub>
+<sub>Python · MCP · glTF · 3D · MIT</sub>
 
-[Explore QuickGrab →](https://github.com/HakanBabus/QuickGrab) · [Download Latest Release →](https://github.com/HakanBabus/QuickGrab/releases/latest)
+[Explore Meshwork →](https://github.com/HakanBabus/Meshwork)
 
 </td>
 </tr>
@@ -42,69 +38,81 @@ A modern, local-first Windows desktop downloader for 1000+ sites with global hot
 
 ### 🎬 [CutLoc](https://github.com/HakanBabus/CutLoc)
 
-**Local-first video editing**
+**Local-first video editor**
 
-An experimental video editor built around a fast, desktop-style workflow — bringing editing tools and media processing together.
+Media editing with a desktop-style interface and a CLI for developers and AI agents.
 
-<sub>React · TypeScript · Fastify · FFmpeg</sub>
+<sub>TypeScript · React · Fastify · FFmpeg</sub>
 
-[Explore CutLoc →](https://github.com/HakanBabus/CutLoc)
+[Explore →](https://github.com/HakanBabus/CutLoc)
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [AgentMaxxing](https://github.com/HakanBabus/AgentMaxxing)
+### ⬇️ [QuickGrab](https://github.com/HakanBabus/QuickGrab)
 
-**More focused agent workflows**
+**Windows video & audio downloader**
 
-A lightweight Codex orchestration skill for delegating work through explicit worker packets and compact, verifiable handoffs.
+A local-first desktop tool powered by yt-dlp and FFmpeg, with hotkeys, trimming and a persistent download queue.
 
-<sub>Codex · Agent orchestration</sub>
+<sub>Python · CustomTkinter · FFmpeg</sub>
 
-[Explore AgentMaxxing →](https://github.com/HakanBabus/AgentMaxxing)
+[Explore →](https://github.com/HakanBabus/QuickGrab) · [Latest release →](https://github.com/HakanBabus/QuickGrab/releases/latest)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📢 [EasyAnnouncement](https://github.com/HakanBabus/EasyAnnouncement)
+### ⚡ [AgentMaxxing](https://github.com/HakanBabus/AgentMaxxing)
 
-**Keep players in the loop**
+**Cost-efficient agent orchestration**
 
-A PocketMine-MP plugin for automatic and manual server announcements, keeping recurring messages easy to manage.
+A Codex workflow for delegating focused tasks and keeping handoffs compact and verifiable.
 
-<sub>PHP · PocketMine-MP</sub>
+<sub>Codex · Multi-agent workflows</sub>
 
-[Explore EasyAnnouncement →](https://github.com/HakanBabus/EasyAnnouncement)
+[Explore →](https://github.com/HakanBabus/AgentMaxxing)
 
 </td>
 <td width="50%" valign="top">
 
-### 💬 [BadWord](https://github.com/HakanBabus/BadWord)
+### 👁️ [VisionOffload](https://github.com/HakanBabus/VisionOffload)
 
-**Configurable chat moderation**
+**Keep visual context lean**
 
-A PocketMine-MP plugin for chat filtering and bad word blocking, with configurable rules for server communities.
+Offloads image work to isolated visual workers so the main agent session stays focused.
 
-<sub>PHP · PocketMine-MP API 5</sub>
+<sub>AI agents · Visual workflows</sub>
 
-[Explore BadWord →](https://github.com/HakanBabus/BadWord)
+[Explore →](https://github.com/HakanBabus/VisionOffload)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### ✨ [release-studio](https://github.com/HakanBabus/release-studio)
+
+**Turn release notes into visuals**
+
+Create release cards from Markdown, public GitHub releases and README sections.
+
+<sub>JavaScript · SVG · PNG · Markdown</sub>
+
+[Explore →](https://github.com/HakanBabus/release-studio)
 
 </td>
 </tr>
 </table>
 
-## What I Explore
+## What I'm Exploring
 
-- **Local-first software** — responsive tools that stay close to the user, especially for editing and creative workflows.
-- **AI-assisted development** — agents, automation, and tooling that make development easier to organize.
-- **Game technology** — systems, simulations, and experiments that connect code with interactive experiences.
-- **Minecraft** — PocketMine-MP plugins and practical tools for server communities.
+- AI-assisted development and agent tooling
+- Procedural 3D generation, creative tools and game technology
+- Local-first desktop and mobile apps
 
-## How I Like to Build
-
-Start with an idea, make a working version, then improve it through iteration. I'm especially drawn to projects where **interfaces, automation, and creative workflows** meet.
+My earlier work includes Minecraft/PocketMine-MP projects such as [EasyAnnouncement](https://github.com/HakanBabus/EasyAnnouncement), [BadWord](https://github.com/HakanBabus/BadWord) and [HologramAPI](https://github.com/HakanBabus/HologramAPI).
 
 ---
 
@@ -114,10 +122,6 @@ Start with an idea, make a working version, then improve it through iteration. I
 
 <sub>Exploring ideas through code, one project at a time.</sub>
 
-<br><br>
-
-<a href="https://github.com/HakanBabus?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_my_repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
-</a>
+[Portfolio](https://hakanbabus.github.io/) · [Explore repositories](https://github.com/HakanBabus?tab=repositories)
 
 </div>
